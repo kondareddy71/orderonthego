@@ -1,7 +1,7 @@
 # 🍽️ OrderOnTheGo – MERN Stack Food Ordering Platform
 
 **OrderOnTheGo** is a full-stack food ordering application built using the **MERN** stack. It enables users to browse restaurants, add items to cart, and place orders. Restaurants can manage their menu and orders via a dedicated dashboard, while admins can promote restaurants and monitor platform activity.
-
+http://localhost:5173/
 ---
 
 ## 🚀 Features
