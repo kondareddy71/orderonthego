@@ -69,7 +69,7 @@ OrderOnTheGo/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/srinu0906/OrderOnTheGo-mern-stack-internship-project.git
+git clone https://github.com/kondareddy71/orderonthego.git
 
 # 2. Install dependencies
 cd client
